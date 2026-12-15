@@ -12,6 +12,10 @@
     {
       "id": "Reference & Docs",
       "description": "Reference sheets, story bibles and file libraries."
+    },
+    {
+      "id": "Audio and Video Editing",
+      "description": "Tools and guides for restoring and re-editing the E-MU founders interview, \"Episode 8 with the founders of E-MU - In The Loop\" (Santa Cruz Community TV, 58 min), on a MacBook Pro M2 Max. Managed by G Bot."
     }
   ],
   "dashboards": [
@@ -94,6 +98,96 @@
       "icon": "📁",
       "updated": "2026-11-24",
       "access": "private"
+    },
+    {
+      "name": "Audio and Video Editing (Drive folder)",
+      "description": "All project files for the E-MU interview restoration in one Drive folder.",
+      "url": "https://drive.google.com/drive/folders/1-HUNUsi6e5yjHK1U-hgLg09eAlcsEQBe",
+      "category": "Audio and Video Editing",
+      "bot": "G Bot",
+      "icon": "📁",
+      "updated": "2026-12-15",
+      "access": "private"
+    },
+    {
+      "name": "Guide: Restoring & Re-editing the E-MU Interview (Mac M2)",
+      "description": "Step-by-step guide to upscaling, cleaning up, and re-editing the interview on a MacBook Pro M2 Max.",
+      "url": "https://docs.google.com/document/d/1i9VBjREuQfQ-TGdiazcAaMQdmH7fG2T76zZoWqG6TpA/edit",
+      "category": "Audio and Video Editing",
+      "bot": "G Bot",
+      "icon": "📘",
+      "updated": "2026-12-15",
+      "access": "private"
+    },
+    {
+      "name": "E-MU Interview: Segment Edit List",
+      "description": "Edit list of the interview's segments for the re-cut.",
+      "url": "https://docs.google.com/document/d/1g063KzkilOf_E2pxquiiuZ4HFcS0vOD65saveVwzEN0/edit",
+      "category": "Audio and Video Editing",
+      "bot": "G Bot",
+      "icon": "✂️",
+      "updated": "2026-12-15",
+      "access": "private"
+    },
+    {
+      "name": "restore_video.sh",
+      "description": "Real-ESRGAN video upscaling script for Mac.",
+      "url": "https://drive.google.com/file/d/1eYuD7lNMGzzdvMJG7CKRpCSnT0BYAbV1/view",
+      "category": "Audio and Video Editing",
+      "bot": "G Bot",
+      "icon": "🎞️",
+      "updated": "2026-12-15",
+      "access": "private"
+    },
+    {
+      "name": "audio_cleanup.sh",
+      "description": "DeepFilterNet audio cleanup script.",
+      "url": "https://drive.google.com/file/d/1us-w6G4x8W0JJt1-1iWY4HRK8DtzQ350/view",
+      "category": "Audio and Video Editing",
+      "bot": "G Bot",
+      "icon": "🎚️",
+      "updated": "2026-12-15",
+      "access": "private"
+    },
+    {
+      "name": "Cleaned Interview Audio (m4a)",
+      "description": "The interview audio after cleanup.",
+      "url": "https://drive.google.com/file/d/1ilgjQf4UiqRvdu5JuhrpnLIdzv781m9_/view",
+      "category": "Audio and Video Editing",
+      "bot": "G Bot",
+      "icon": "🎧",
+      "updated": "2026-12-15",
+      "access": "private"
+    },
+    {
+      "name": "Transcript (clean)",
+      "description": "A clean, readable transcript of the interview.",
+      "url": "https://docs.google.com/document/d/1JdM85GhcxQxK9PIjjgObDfz-Da6lQydGgOChz1O-96U/edit",
+      "category": "Audio and Video Editing",
+      "bot": "G Bot",
+      "icon": "📝",
+      "updated": "2026-12-15",
+      "access": "private"
+    },
+    {
+      "name": "Transcript (timestamped)",
+      "description": "The interview transcript with timestamps, for editing.",
+      "url": "https://docs.google.com/document/d/1jOxUzc7GTaPlKGkyS2AqOdri1BkjFxpNaeQOHOBwZxU/edit",
+      "category": "Audio and Video Editing",
+      "bot": "G Bot",
+      "icon": "⏱️",
+      "updated": "2026-12-15",
+      "access": "private"
+    },
+    {
+      "name": "Source Video on YouTube",
+      "description": "The original \"Episode 8 with the founders of E-MU - In The Loop\" upload.",
+      "url": "https://youtu.be/zSfZmT7iq64",
+      "category": "Audio and Video Editing",
+      "bot": "G Bot",
+      "icon": "▶️",
+      "updated": "2026-12-15",
+      "access": "public"
     }
   ]
 }
