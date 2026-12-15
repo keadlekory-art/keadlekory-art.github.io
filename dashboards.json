@@ -1,0 +1,99 @@
+{
+  "site": {
+    "owner": "Kory Keadle",
+    "title": "Kory's Dashboards",
+    "tagline": "Every dashboard, tracker and reference in one place."
+  },
+  "categories": [
+    {
+      "id": "Dashboards",
+      "description": "Live dashboards and trackers for bots, research and projects."
+    },
+    {
+      "id": "Reference & Docs",
+      "description": "Reference sheets, story bibles and file libraries."
+    }
+  ],
+  "dashboards": [
+    {
+      "name": "Grok Dashboard",
+      "description": "Home base for Kory's Grok bots and projects: bot pages, project cards, My AI Apps links, Grok Files, and semantic search across research and prompts.",
+      "url": "https://keadlekory-art.github.io/grok-dashboard/",
+      "category": "Dashboards",
+      "bot": "Dashboard Manager",
+      "icon": "🤖",
+      "updated": "2026-11-25",
+      "access": "public"
+    },
+    {
+      "name": "The History of E-Mu Systems",
+      "description": "Filterable 1970–2015 timeline, technical profiles of the people, company locations over the years, interviews & sources, and 46 technical documents (datasheets, patents, schematics).",
+      "url": "https://cursor.com/canvas/store-dabfb917-1b32-4570-b064-94c342b12aa9/69d4cd2d-98e0-4289-8aec-9d084c1b00e8",
+      "category": "Dashboards",
+      "bot": "Research Director",
+      "icon": "🎛️",
+      "updated": "2026-12-14",
+      "access": "private"
+    },
+    {
+      "name": "The History of the Synthesizer Keyboard",
+      "description": "61-event timeline filterable by era or topic, 20 technical profiles of inventors, and a comparison of landmark keyboards.",
+      "url": "https://cursor.com/canvas/store-dabfb917-1b32-4570-b064-94c342b12aa9/c3e6b785-70a8-4c1c-9487-80b4bb178850",
+      "category": "Dashboards",
+      "bot": "Research Director",
+      "icon": "🎹",
+      "updated": "2026-12-14",
+      "access": "private"
+    },
+    {
+      "name": "Camera Directions Reference Sheet",
+      "description": "30 visual entries covering shot sizes, camera angles, camera movements and lens choices, each with an example and when to use it.",
+      "url": "https://cursor.com/canvas/store-dabfb917-1b32-4570-b064-94c342b12aa9/9751b0bd-5615-4781-ad79-a897f2e11507",
+      "category": "Reference & Docs",
+      "bot": "Shot Director",
+      "icon": "🎬",
+      "updated": "2026-11-23",
+      "access": "private"
+    },
+    {
+      "name": "Film Stock Reference Sheet",
+      "description": "24 film stocks with example images, look descriptions, moods and copy-ready prompt phrases.",
+      "url": "https://cursor.com/canvas/store-dabfb917-1b32-4570-b064-94c342b12aa9/b404aaf3-1466-485f-b3e7-253aaa57aef6",
+      "category": "Reference & Docs",
+      "bot": "Shot Director",
+      "icon": "🎞️",
+      "updated": "2026-11-23",
+      "access": "private"
+    },
+    {
+      "name": "Aetherion Story Bible (Zanthia)",
+      "description": "Story bible for Zachary's sci-fi saga: the pitch, character sheets, and a concept art section with the world map, locations and original character designs.",
+      "url": "https://cursor.com/canvas/store-dabfb917-1b32-4570-b064-94c342b12aa9/5e5f7e9e-e857-40e8-9def-138a5dc2cfa0",
+      "category": "Reference & Docs",
+      "bot": "Zachary's Movie Project Bot",
+      "icon": "📖",
+      "updated": "2026-12-13",
+      "access": "public"
+    },
+    {
+      "name": "More Art Concepts",
+      "description": "Companion page with five more concept images for the Zanthia / Aetherion story.",
+      "url": "https://cursor.com/canvas/store-dabfb917-1b32-4570-b064-94c342b12aa9/f9379b92-0d78-49e7-8b43-6d1f96a87dd2",
+      "category": "Reference & Docs",
+      "bot": "Zachary's Movie Project Bot",
+      "icon": "🎨",
+      "updated": "2026-12-13",
+      "access": "private"
+    },
+    {
+      "name": "Grok Files (Google Drive)",
+      "description": "All Grok files in one Drive folder, sorted into Dashboard, Videos & Storyboards, Characters & Reference Images, Prompts & Camera Guides, and Stories & Scripts.",
+      "url": "https://drive.google.com/drive/folders/1AZxZvMA_0BTNySO3B40mhKBrlsmPzNi1",
+      "category": "Reference & Docs",
+      "bot": "Dashboard Manager",
+      "icon": "📁",
+      "updated": "2026-11-24",
+      "access": "private"
+    }
+  ]
+}

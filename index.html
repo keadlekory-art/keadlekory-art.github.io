@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kory's Dashboards</title>
+  <meta name="description" content="Every dashboard, tracker and reference sheet of Kory Keadle in one place.">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90' fill='%234f8cff'%3E%E2%97%86%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Kory's Dashboards, home"><span class="brand-mark" aria-hidden="true">◆</span> Kory's Dashboards</a>
+      <nav aria-label="Main">
+        <a href="#top">Home</a>
+        <a href="#dashboards">Dashboards</a>
+        <a href="#about">About</a>
+        <a href="https://keadlekory-art.github.io/grok-dashboard/" class="nav-cta">Grok Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <p class="eyebrow">Welcome back</p>
+        <h1>Kory Keadle's <span class="grad">Dashboards</span></h1>
+        <p class="lead" id="tagline">Every dashboard, tracker and reference in one place.</p>
+        <div class="stats" id="stats" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="container" id="dashboards" aria-labelledby="dash-heading">
+      <h2 id="dash-heading" class="visually-hidden">All dashboards</h2>
+      <div class="toolbar">
+        <div class="search">
+          <label for="search" class="visually-hidden">Search dashboards</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="search" type="search" placeholder="Search dashboards, bots, topics…  ( press / )" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+      </div>
+      <p class="result-count" id="count" role="status" aria-live="polite"></p>
+      <div id="content"></div>
+      <noscript><p class="empty">This page needs JavaScript to list the dashboards. See dashboards.json for the raw list.</p></noscript>
+    </section>
+
+    <section class="container about" id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About this hub</h2>
+      <p>This is the front door to all of Kory's dashboards. Each card is one entry in <code>dashboards.json</code>, so new dashboards appear here as soon as they are added. A lock badge means the page is private and needs you to be signed in to your Grok Bot account to open it.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> Kory Keadle</span>
+      <span>Maintained by Dashboard Manager · <a href="https://github.com/keadlekory-art/keadlekory-art.github.io">Source on GitHub</a></span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
