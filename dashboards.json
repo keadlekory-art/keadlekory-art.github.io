@@ -150,6 +150,16 @@
       "access": "private"
     },
     {
+      "name": "How to Execute the .sh File on My Mac",
+      "description": "Terminal steps for running restore_video.sh and audio_cleanup.sh on the Mac.",
+      "url": "https://docs.google.com/document/d/1UnPmxyYdu2aMS6Wq6StenOaKmd6GHenjCvBYL0a90WQ/edit",
+      "category": "Audio and Video Editing",
+      "bot": "G Bot",
+      "icon": "💻",
+      "updated": "2026-12-15",
+      "access": "private"
+    },
+    {
       "name": "Cleaned Interview Audio (m4a)",
       "description": "The interview audio after cleanup.",
       "url": "https://drive.google.com/file/d/1ilgjQf4UiqRvdu5JuhrpnLIdzv781m9_/view",
