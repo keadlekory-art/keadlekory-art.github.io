@@ -90,6 +90,10 @@ code { background: var(--surface); border: 1px solid var(--border); padding: 0.1
 .empty { text-align: center; color: var(--text-muted); padding: 3rem 1rem; border: 1px dashed var(--border); border-radius: var(--radius); }
 
 /* About + footer */
+.about-me { border-bottom: 1px solid var(--border); }
+.about-me h2 { font-size: 1.5rem; margin-bottom: 0.9rem; }
+.about-me p { color: var(--text-muted); max-width: 52rem; margin-bottom: 0.9rem; line-height: 1.65; }
+.about-me p:last-child { margin-bottom: 0; }
 .about { border-top: 1px solid var(--border); }
 .about h2 { font-size: 1.25rem; margin-bottom: 0.75rem; }
 .about p { color: var(--text-muted); max-width: 46rem; }
