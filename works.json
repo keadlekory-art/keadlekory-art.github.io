@@ -1,0 +1,156 @@
+{
+  "_comment": "Portfolio content. 'featured' = large Featured Work cards; 'videos' = the full grid of channel videos; 'other' = Other Work cards. Each video: title, url (YouTube/Vimeo/Drive/mp4), thumbnail (optional; YouTube thumbnails are auto-detected), description, date (YYYY-MM-DD), duration. Titles are Kory's own YouTube titles.",
+  "channel": {
+    "label": "YouTube channel",
+    "url": "https://www.youtube.com/@KoryKeadle"
+  },
+  "featured": [
+    {
+      "title": "Another AI concept video",
+      "url": "https://www.youtube.com/watch?v=CnyCX1WRIKY",
+      "thumbnail": "assets/thumbs/CnyCX1WRIKY.jpg",
+      "date": "2026-12-04",
+      "duration": "1:12"
+    },
+    {
+      "title": "Genie test footage",
+      "url": "https://www.youtube.com/watch?v=Xy1EXnYikmc",
+      "thumbnail": "assets/thumbs/Xy1EXnYikmc.jpg",
+      "date": "2026-11-26",
+      "duration": "1:09"
+    },
+    {
+      "title": "Zanthia Test reel",
+      "url": "https://www.youtube.com/watch?v=4Ux1EhGGk4w",
+      "thumbnail": "assets/thumbs/4Ux1EhGGk4w.jpg",
+      "date": "2026-11-25",
+      "duration": "0:51"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Another AI concept video",
+      "url": "https://www.youtube.com/watch?v=CnyCX1WRIKY",
+      "thumbnail": "assets/thumbs/CnyCX1WRIKY.jpg",
+      "date": "2026-12-04",
+      "duration": "1:12"
+    },
+    {
+      "title": "Genie test footage",
+      "url": "https://www.youtube.com/watch?v=Xy1EXnYikmc",
+      "thumbnail": "assets/thumbs/Xy1EXnYikmc.jpg",
+      "date": "2026-11-26",
+      "duration": "1:09"
+    },
+    {
+      "title": "Zanthia Test reel",
+      "url": "https://www.youtube.com/watch?v=4Ux1EhGGk4w",
+      "thumbnail": "assets/thumbs/4Ux1EhGGk4w.jpg",
+      "date": "2026-11-25",
+      "duration": "0:51"
+    },
+    {
+      "title": "Camping alone",
+      "url": "https://www.youtube.com/watch?v=foU98Vfa0cQ",
+      "thumbnail": "assets/thumbs/foU98Vfa0cQ.jpg",
+      "date": "2026-10-16",
+      "duration": "0:38"
+    },
+    {
+      "title": "Keadle game time",
+      "url": "https://www.youtube.com/watch?v=jKEVdHdNVO0",
+      "thumbnail": "assets/thumbs/jKEVdHdNVO0.jpg",
+      "date": "2026-07-24",
+      "duration": "4:01"
+    },
+    {
+      "title": "Another Feral Adventure",
+      "url": "https://www.youtube.com/watch?v=7uHQx-PtEPU",
+      "thumbnail": "assets/thumbs/7uHQx-PtEPU.jpg",
+      "date": "2026-05-04",
+      "duration": "2:37"
+    },
+    {
+      "title": "Polyfuse",
+      "url": "https://www.youtube.com/watch?v=fOvwMDA-65s",
+      "thumbnail": "assets/thumbs/fOvwMDA-65s.jpg",
+      "date": "2026-04-05",
+      "duration": "2:58"
+    },
+    {
+      "title": "Folding Up The Edges",
+      "url": "https://www.youtube.com/watch?v=0OFeFkpuYzQ",
+      "thumbnail": "assets/thumbs/0OFeFkpuYzQ.jpg",
+      "date": "2026-04-05",
+      "duration": "2:52",
+      "description": "AI generated music, original lyrics by Kory Keadle."
+    },
+    {
+      "title": "Good Looks",
+      "url": "https://www.youtube.com/watch?v=STFJnD8u7lI",
+      "thumbnail": "assets/thumbs/STFJnD8u7lI.jpg",
+      "date": "2026-03-29",
+      "duration": "2:24",
+      "description": "AI generated music, original lyrics by Jason Audiso and Kory Keadle."
+    },
+    {
+      "title": "AI Test Footage",
+      "url": "https://www.youtube.com/watch?v=ZHChioSX3A4",
+      "thumbnail": "assets/thumbs/ZHChioSX3A4.jpg",
+      "date": "2026-03-15",
+      "duration": "1:19"
+    },
+    {
+      "title": "Dragons Den",
+      "url": "https://www.youtube.com/watch?v=n6QLpSDg5hY",
+      "thumbnail": "assets/thumbs/n6QLpSDg5hY.jpg",
+      "date": "2026-02-15",
+      "duration": "4:22"
+    }
+  ],
+  "placeholder": {
+    "count": 3,
+    "label": "Coming soon",
+    "text": "A cinematic AI short story video will be featured here."
+  },
+  "other": [
+    {
+      "category": "Restoration",
+      "title": "Restoring the E-MU Founders Interview",
+      "description": "Upscaling, audio cleanup and re-editing of \"Episode 8 with the founders of E-MU - In The Loop\", a 58-minute archival interview produced by Santa Cruz Community TV, using Real-ESRGAN and DeepFilterNet.",
+      "credit": "Source video: Santa Cruz Community TV",
+      "links": [
+        {
+          "label": "Watch the original on YouTube",
+          "url": "https://youtu.be/zSfZmT7iq64"
+        }
+      ]
+    },
+    {
+      "category": "Research",
+      "title": "The History of E-Mu Systems",
+      "description": "A researched history of E-mu Systems: a filterable 1970–2015 timeline, technical profiles of the people, company locations over the years, interviews and sources, and a collection of technical documents."
+    },
+    {
+      "category": "Research",
+      "title": "The History of the Synthesizer Keyboard",
+      "description": "A researched history of the synthesizer keyboard: a 61-event timeline filterable by era or topic, technical profiles of inventors, and a comparison of landmark keyboards."
+    },
+    {
+      "category": "Storyboards & Characters",
+      "title": "Greek Dance Storyboard",
+      "description": "Storyboard and AI video technique work for a story about Socrates, Plato and Bob: orbit and arc shots of robed dancers, character sheets, and face preservation across shots."
+    },
+    {
+      "category": "Story Development",
+      "title": "Zanthia (Zachary's Movie Project)",
+      "description": "A sci-fi saga in early development, set on the world Zanthia. It follows ten students before, during and after a four-year advanced military academy.",
+      "links": [
+        {
+          "label": "Open the Zanthia Story Bible",
+          "url": "https://cursor.com/canvas/store-dabfb917-1b32-4570-b064-94c342b12aa9/5e5f7e9e-e857-40e8-9def-138a5dc2cfa0"
+        }
+      ]
+    }
+  ]
+}
